@@ -18,30 +18,35 @@ class Student {
 
     public void Display_Student() {
         System.out.println("Collage Name :" + clgName + "\nRoll no. :" + roll_no + "\nStudent name :" + StudName);
+        System.out.println("done by onkar");
     }
 }
 
-class Result extends Student{
+class Result extends Student {
     int marks;
 
     public void setMarks(int m) {
         marks = m;
     }
-    public void Display_Result(){
+
+    public void Display_Result() {
         System.out.println("Marks :" + marks);
     }
 }
 
-class Year extends Student{
+class Year extends Student {
     public String yr;
-    public void setYear(String y){
-        yr=y;
+
+    public void setYear(String y) {
+        yr = y;
     }
-    public void Display_Year(){
+
+    public void Display_Year() {
         System.out.println("year : " + yr);
     }
 }
-public class E_Hierarchical_Inheritance{
+
+public class E_Hierarchical_Inheritance {
     public static void main(String[] args) {
         Student.setClg("Dr.n.j.paulbudhe polytechnic");
         Scanner sc = new Scanner(System.in);
